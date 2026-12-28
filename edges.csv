@@ -1,0 +1,35 @@
+edge_id,source_id,target_id,product,quantity,lead_time_days
+E001,JNPT,SUEZ,"Rice, spices & frozen foods (Suez routing)",100,8.0
+E002,MUNDRA,SUEZ,"Rice, sugar & edible oils (Suez routing)",90,7.5
+E003,COLOMBO,SUEZ,Tea & spices (Suez routing),60,9.5
+E004,SINGAPORE,SUEZ,Seafood & packaged foods (Suez routing),250,13.0
+E005,PORTKLANG,SUEZ,Palm oil & food ingredients (Suez routing),120,12.0
+E006,CAIMEP,SUEZ,"Frozen shrimp, cashews & coffee (Suez routing)",110,14.5
+E007,JNPT,CAPE,"Rice, spices & frozen foods (Cape routing)",10,12.5
+E008,MUNDRA,CAPE,"Rice, sugar & edible oils (Cape routing)",9,12.0
+E009,COLOMBO,CAPE,Tea & spices (Cape routing),6,11.0
+E010,SINGAPORE,CAPE,Seafood & packaged foods (Cape routing),25,14.5
+E011,PORTKLANG,CAPE,Palm oil & food ingredients (Cape routing),12,14.0
+E012,CAIMEP,CAPE,"Frozen shrimp, cashews & coffee (Cape routing)",11,15.5
+E013,SUEZ,PIRAEUS,Imported food containers (Suez routing),70,1.5
+E014,SUEZ,ALGECIRAS,Imported food containers (Suez routing),60,5.0
+E015,SUEZ,ROTTERDAM,Imported food containers (Suez routing),200,8.5
+E016,SUEZ,ANTWERP,Imported food containers (Suez routing),110,8.5
+E017,SUEZ,HAMBURG,Imported food containers (Suez routing),120,9.5
+E018,SUEZ,NYNJ,Imported food containers (Suez routing),80,13.0
+E019,SUEZ,SAVANNAH,Imported food containers (Suez routing),50,14.0
+E020,SUEZ,NORFOLK,Imported food containers (Suez routing),20,13.5
+E021,SUEZ,CHARLESTON,Imported food containers (Suez routing),20,14.0
+E022,CAPE,PIRAEUS,Imported food containers (Cape routing),7,17.5
+E023,CAPE,ALGECIRAS,Imported food containers (Cape routing),6,14.0
+E024,CAPE,ROTTERDAM,Imported food containers (Cape routing),20,15.5
+E025,CAPE,ANTWERP,Imported food containers (Cape routing),11,16.0
+E026,CAPE,HAMBURG,Imported food containers (Cape routing),12,16.5
+E027,CAPE,NYNJ,Imported food containers (Cape routing),8,17.5
+E028,CAPE,SAVANNAH,Imported food containers (Cape routing),5,17.0
+E029,CAPE,NORFOLK,Imported food containers (Cape routing),2,17.5
+E030,CAPE,CHARLESTON,Imported food containers (Cape routing),2,17.0
+E031,NYNJ,DC_NE,Imported food containers (inland to food DC),80,1.0
+E032,NORFOLK,DC_MA,Imported food containers (inland to food DC),20,1.0
+E033,SAVANNAH,DC_SE,Imported food containers (inland to food DC),50,1.5
+E034,CHARLESTON,DC_SE,Imported food containers (inland to food DC),20,2.0

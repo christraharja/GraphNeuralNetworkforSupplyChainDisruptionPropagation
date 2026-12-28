@@ -1,0 +1,21 @@
+node_id,node_type,name,location,latitude,longitude
+JNPT,supplier,Nhava Sheva (JNPT) Port,"Mumbai, India",18.95,72.95
+MUNDRA,supplier,Mundra Port,"Gujarat, India",22.74,69.7
+COLOMBO,supplier,Colombo Port,"Colombo, Sri Lanka",6.95,79.85
+SINGAPORE,supplier,Port of Singapore,Singapore,1.26,103.84
+PORTKLANG,supplier,Port Klang,"Selangor, Malaysia",3.0,101.38
+CAIMEP,supplier,Cai Mep Port,"Ba Ria-Vung Tau, Vietnam",10.52,107.03
+SUEZ,warehouse,Suez Canal (chokepoint hub),Egypt,30.5,32.35
+CAPE,warehouse,Cape of Good Hope (chokepoint hub),South Africa,-34.36,18.47
+PIRAEUS,warehouse,Port of Piraeus,"Piraeus, Greece",37.94,23.63
+ALGECIRAS,warehouse,Port of Algeciras,"Algeciras, Spain",36.13,-5.43
+ROTTERDAM,warehouse,Port of Rotterdam,"Rotterdam, Netherlands",51.95,4.14
+ANTWERP,warehouse,Port of Antwerp,"Antwerp, Belgium",51.27,4.3
+HAMBURG,warehouse,Port of Hamburg,"Hamburg, Germany",53.54,9.96
+NYNJ,warehouse,Port of New York and New Jersey,"Newark NJ, USA",40.68,-74.15
+SAVANNAH,warehouse,Port of Savannah,"Savannah GA, USA",32.13,-81.14
+NORFOLK,warehouse,Port of Virginia (Norfolk),"Norfolk VA, USA",36.9,-76.33
+CHARLESTON,warehouse,Port of Charleston,"Charleston SC, USA",32.8,-79.93
+DC_NE,distribution_center,Northeast Food DC (illustrative),"New Jersey, USA",40.52,-74.41
+DC_SE,distribution_center,Southeast Food DC (illustrative),"Atlanta GA, USA",33.75,-84.39
+DC_MA,distribution_center,Mid-Atlantic Food DC (illustrative),"Richmond VA, USA",37.54,-77.44
